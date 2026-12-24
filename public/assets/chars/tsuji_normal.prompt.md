@@ -1,0 +1,40 @@
+# char.tsuji.normal
+
+- **Kind:** portrait
+- **Status:** final
+- **Current file:** chars/tsuji_normal.webp
+- **Final size / format:** 900×1200 px, WebP with transparency
+
+## Prompt (paste this whole block)
+
+```text
+Modern anime visual-novel character art for a comic courtroom drama. Clean confident dark lineart, heavier on the outer contour than on the inner folds; flat cel shading with exactly one soft shadow tone, no gradients, no painterly texture.
+Light: one soft, neutral-warm key light from the upper left and slightly in front, so shadows fall towards the right of the picture. No rim light, no coloured light, no glow.
+Design: build the figure from one big simple shape that can be recognised when it is filled in solid black. One dominant clothing colour covers most of the figure, with one supporting colour and one small accent, exactly as named below. Draw only the clothes, jewellery and props that are listed; add nothing.
+Camera: at the character's own eye level, straight on. The head is upright and the chin level unless the pose says otherwise.
+Face: draw the age, weight and bone structure described, not a standard handsome or pretty face. The expression is the one described and is carried by the eyebrows, eyes and mouth together.
+Hands: visible, complete, five fingers each, and doing something specific.
+Canvas: 3:4 portrait, 900x1200, transparent background (PNG with alpha) with clean edges. Unless a Framing line below says otherwise: one figure, centred, cut off cleanly by the bottom edge at mid-thigh, with clear space above the hair and on both sides, and no part of the hair, hands or clothes cropped.
+Paint only the person and what they hold or wear: no furniture, no floor, no door, no cast shadow on the ground, no impact lines, motion lines, sparkles or symbols around the figure (the game animates those itself).
+No text, no logos, no watermark. Original character design.
+
+Kohei Tsuji, 38, who runs a ski lodge's snowmobile tours and lives off his smile: a short, soft, round-shouldered man lost inside a padded bright-orange snowmobile suit two sizes too big and zipped to the chin, so that his outline is a bell with a head on top. An enormous brown fake-fur trapper hat with long ear flaps, a small weak chin, round cheeks, a wind-chapped pink nose, close-set anxious eyes, a thin hopeful moustache, a gap between his front teeth. Cream fleece lining shows at the collar and cuffs. His one prop is a smartphone in a plain black case. Dominant colour orange, supporting colour brown, accent cream. Both ear flaps are folded up over the hat and tied together on top, so his cold pink ears show.
+Pose and expression: selling. One thumbs-up is pushed out towards the viewer at the end of a very short arm in a very fat sleeve, while the other hand, without his looking at it, slides the phone face-down into his chest pocket. An enormous gap-toothed salesman's smile that has not told his eyes about it: they are already checking whether you noticed the phone.
+Framing: leave 40 px clear above the hat.
+Consistency: the attached image is this man in this pose, already right in everything but the hat. Keep his face, clothes, pose, line weight and shading. Change only the ear flaps, which hang down in it, and the space above the hat.
+```
+
+### Notes
+
+Reference: the first try at the new design. Both ears can be seen. Filled in black, he reads as a bell with a fur hat. He looks like nobody else in the cast, least of all the property developer. The phone screen is not visible. No watch.
+
+## Acceptance checklist
+
+- [ ] Exactly 900×1200 px
+- [ ] Transparent background; the same person, clothes and line work as in the character's other poses
+- [ ] No watermark
+- [ ] Licence recorded in the manifest `source` field
+
+## When it is done
+
+Save the file next to this one (replacing the current file), change `file` for `char.tsuji.normal` in `public/assets/manifest.json`, set `status` to `final`, delete any `redo`, `next` and `standIn` fields and fill in `source`. Then run `npm run webp` to convert PNGs.

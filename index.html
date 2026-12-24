@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#1c2236">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="screen-orientation" content="portrait">
+  <title>HANKO!</title>
+  <!-- Until src/styles.css arrives, only the dark: without it the page is bare text, "Turn your phone" first of all. -->
+  <style>html { background: #0f1322; } body { visibility: hidden; }</style>
+</head>
+<body>
+  <div id="app">
+    <section id="scene" aria-label="Scene">
+      <div id="stage">
+        <img id="bg" alt="" hidden>
+        <div id="actor"><div class="pose"><img alt="" hidden><svg class="grade" viewBox="0 0 900 1200" aria-hidden="true"><text x="735" y="250" text-anchor="middle"></text></svg></div></div>
+        <img id="fg" alt="" hidden>
+      </div>
+      <div id="dip" aria-hidden="true"></div>
+      <header id="hud" hidden>
+        <div id="seals" hidden role="img" aria-label="Credibility"></div>
+        <div class="tabs">
+          <button id="btn-skip" hidden aria-pressed="false" aria-label="Skip the lines you have read" data-t>Skip</button>
+          <button id="btn-file" data-t>File</button>
+          <button id="btn-menu" aria-label="Menu"><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><path d="M0 2h20M0 8h20M0 14h13" stroke="#1c2236" stroke-width="3"/></svg></button>
+        </div>
+      </header>
+    </section>
+    <section id="dialogue" hidden aria-live="polite">
+      <div class="paper">
+        <div class="wedge" aria-hidden="true"></div>
+        <div class="sheet">
+          <div class="who"><small class="via" hidden></small><span class="name"></span><em class="cross-name" hidden></em></div>
+          <button class="hear" hidden aria-label="Hear the line again"><svg viewBox="0 0 26 22" width="26" height="22" aria-hidden="true"><path d="M1.5 7.6 6.4 7 12.6 1.4 12 20.8 6.2 15.2 1.8 15z" fill="currentColor"/><path d="M16.2 7.2c1.9 2.2 1.8 5.4-.2 7.6M19.9 3.9c3.7 4.1 3.6 10-.3 14.1" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg></button>
+          <div class="tabrow" hidden></div>
+          <div class="body">
+            <div class="text"></div>
+            <div class="translation" hidden><span class="by" aria-hidden="true"></span><span class="tl-who"></span><span class="tl-text"></span></div>
+          </div>
+          <div class="desk">
+            <div id="objective" hidden></div>
+            <div class="choices"></div>
+            <nav id="cross-bar" hidden aria-label="Cross-examination"></nav>
+          </div>
+          <div class="corner" aria-hidden="true"><i></i><b></b></div>
+        </div>
+      </div>
+      <div class="photo" hidden><img alt=""></div>
+      <div class="sign" aria-hidden="true"></div>
+      <div class="nameseal" aria-hidden="true"></div>
+    </section>
+    <div id="overlay" hidden></div>
+    <div id="popover" hidden></div>
+    <div id="toast" aria-live="polite"></div>
+  </div>
+  <div id="rotate" role="alert">
+    <div>
+      <p data-t><b>HANKO!</b> is played upright.<br>Turn your phone to portrait.</p>
+      <small data-t>Turn it back to carry on where you left off.</small>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

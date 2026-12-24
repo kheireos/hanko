@@ -1,0 +1,68 @@
+reji             レジ           1.07s  pitch HL       want HL      ok  レ235 ジ194
+okane            お金           1.09s  pitch LHH                   unchecked  オ194 カ225 ネ218
+seefu            セーフ          1.19s  pitch HLL      want HLL     ok  セ266 エ231 フ226
+reo              レオ           1.07s  pitch HL                    unchecked  レ254 オ208
+onigiri          おにぎり         1.26s  pitch LHLL     want LHLL    ok  オ201 ニ257 ギ199 リ201
+kasa             傘            1.02s  pitch HL       want HL      ok  カ251 サ202
+kinko            金庫           1.22s  pitch HLL      want HLL     ok  キ272 ン216 コ227
+kanda            神田           1.12s  pitch HHL                   unchecked  カ225 ン232 ダ196
+ie               家            0.81s  pitch HL                    unchecked  イ249 エ224
+zutto            ずっと          1.15s  pitch L-H                   unchecked  ズ187 ッ ト210
+ame              雨            0.95s  pitch HL       want HL      ok  ア216 メ190
+mujun            矛盾           1.16s  pitch HHL                   unchecked  ム188 ジュ207 ン175
+arimasen         ありません        1.43s  pitch LLHHL                 unchecked  ア205 リ217 マ273 セ250 ン185
+heya             部屋           1.02s  pitch HH                    unchecked  ヘ209 ヤ207
+chawan           茶碗           1.15s  pitch HHH                   unchecked  チャ192 ワ199 ン188
+okyakusama       お客様          1.37s  pitch LL-HL                 unchecked  オ198 キャ229 ク サ269 マ198
+kimashita        来ました         1.27s  pitch HH-L                  unchecked  キ219 マ223 シ タ192
+irasshaimashita  いらっしゃいました    1.79s  pitch LL-HHH-L              unchecked  イ207 ラ190 ッ シャ259 イ250 マ245 シ タ185
+mairimashita     参りました        1.49s  pitch LHHH-L                unchecked  マ201 イ240 リ252 マ246 シ タ180
+musuko           息子           1.14s  pitch H-H                   unchecked  ム197 ス コ216
+fujimura         藤村           1.24s  pitch LHHL                  unchecked  フ198 ジ231 ム246 ラ175
+honmono          本物           1.33s  pitch HHHH                  unchecked  ホ206 ン215 モ218 ノ203
+hanko            はんこ          1.22s  pitch LHH      want LHH     ok  ハ208 ン248 コ259
+fuutou           封筒           1.35s  pitch HHLL                  unchecked  フ224 ウ248 ト223 オ184
+houchou          包丁           1.34s  pitch HHHL                  unchecked  ホ210 オ221 チョ212 オ189
+hiki             匹            1.01s  pitch -H                    unchecked  ヒ キ205
+hon              本            1.00s  pitch HL                    unchecked  ホ273 ン190
+mai              枚            1.00s  pitch HL                    unchecked  マ229 イ193
+motte            持って          1.15s  pitch H-L                   unchecked  モ229 ッ テ193
+ura              裏            0.92s  pitch HH                    unchecked  ウ213 ラ196
+maguro           まぐろ          1.16s  pitch LHH                   unchecked  マ188 グ214 ロ208
+kuro             黒            0.98s  pitch HL       want HL      ok  ク261 ロ215
+kuroda           黒田           1.10s  pitch HHH                   unchecked  ク215 ロ210 ダ209
+aikata           相方           1.22s  pitch LHHL                  unchecked  ア231 イ260 カ256 タ210
+chau             ちゃう          1.07s  pitch HL       want HL      ok [dialect]  チャ268 ウ197
+gakuya           楽屋           1.17s  pitch LHH                   unchecked  ガ188 ク243 ヤ225
+honma            ほんま          1.21s  pitch HLL      want HLL     ok [dialect]  ホ240 ン189 マ182
+ya               ほんまや         1.31s  pitch HLLL     want HLLL    ok [dialect]  ホ221 ン187 マ174 ヤ187
+akan             あかん          1.10s  pitch LHL      want LHL     ok [dialect]  ア203 カ252 ン188
+nandeyanen       なんでやねん       1.56s  pitch HHHHLL   want HHHHLL  ok [dialect]  ナ259 ン284 デ278 ヤ273 ネ212 ン209
+ookini           おおきに         1.27s  pitch HLLL     want HLLL    ok [dialect]  オ254 オ208 キ209 ニ216
+da               本当だ          1.41s  pitch HHHHL                 unchecked  ホ209 ン219 ト219 オ207 ダ186
+okaasan          お母さん         1.41s  pitch LHLLL    want LHLLL   ok  オ208 カ269 ア216 サ223 ン203
+ochaya           お茶屋          1.07s  pitch LHH                   unchecked  オ200 チャ228 ヤ222
+okoshiyasu       おこしやす        1.43s  pitch LHHHL    want LHHHL   ok [dialect]  オ200 コ255 シ243 ヤ256 ス210
+kekkou           結構です         1.47s  pitch H-HLL-                unchecked  ケ275 ッ コ251 オ210 デ184 ス
+dosu             そうどす         1.29s  pitch HLLL     want HLLL    ok [dialect]  ソ235 オ198 ド196 ス195
+bubuzuke         ぶぶ漬けでも、どうどす？ 2.75s  pitch LLHHLL-LHLL              unchecked [dialect]  ブ186 ブ212 ズ233 ケ257 デ231 モ206 、 ド201 オ250 ド199 ス181
+tokei            時計           1.14s  pitch LHL                   unchecked  ト196 ケ240 エ204
+ikezu            いけず          1.16s  pitch LHL                   unchecked [dialect]  イ200 ケ265 ズ180
+hashi_bridge     橋が           1.21s  pitch LHL      want LHL     ok  ハ207 シ247 ガ196
+hashi_edge       端が           1.21s  pitch LHH      want LHH     ok  ハ210 シ257 ガ263
+hashi_chop       箸が           1.21s  pitch HLL      want HLL     ok  ハ250 シ206 ガ202
+hikidashi        引き出し         1.29s  pitch -HLL                  unchecked  ヒ キ248 ダ213 シ196
+kakushita        隠した          1.25s  pitch L-HL     want LHHL    ok  カ200 ク シ251 タ198
+tsuuyaku         通訳           1.29s  pitch HLLL     want HLLL    ok  ツ265 ウ229 ヤ209 ク218
+yuki             雪            1.03s  pitch HH                    unchecked  ユ194 キ199
+kagi             鍵            1.05s  pitch HH                    unchecked  カ191 ギ199
+kacha            カチャ          1.10s  pitch HL       want HL      ok  カ227 チャ190
+gashan           ガシャン         1.21s  pitch HLL      want HLL     ok  ガ242 シャ209 ン193
+dosa             ドサッ          1.19s  pitch HL-      want HLL     ok  ド215 サ183 ッ
+kyukkyu          キュッキュッ       1.26s  pitch H-L-     want HLLL    ok  キュ237 ッ キュ186 ッ
+zakuzaku         ザクザク         1.29s  pitch HLLL     want HLLL    ok  ザ254 ク212 ザ216 ク219
+amagi            天城           1.15s  pitch LHH      want LHH     ok  ア186 マ225 ギ219
+gomennasai       ごめんなさい       1.62s  pitch LHHHHL   want LHHHHL  ok  ゴ206 メ279 ン263 ナ253 サ261 イ198
+taihen           大変           1.30s  pitch LHHH     want LHHH    ok  タ203 イ245 ヘ256 ン240
+soorii           ソーリー         1.40s  pitch HLLL     want HLLL    ok  ソ315 オ233 リ245 イ211
+yua              ユア           1.11s  pitch HL       want HL      ok  ユ238 ア181

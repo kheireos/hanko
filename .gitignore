@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.vite/
+__pycache__/
+.art-draft/
+.work_game_review/
+site/
+# Notes written while playing: the tester's own words and saves.
+feedback/
